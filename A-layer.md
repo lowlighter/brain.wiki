@@ -13,6 +13,8 @@ Il est également nécessaire d'ajouter le chemin du dossier de l'application à
 
 ### Connectique
 
+La connectique de la plateforme aux différents appareils est symbolisée par la présence, ou non, de certains personnages sur l'interface principale.
+
 ## Serveur
 
 ![alayer](https://github.com/lowlighter/brain/blob/master/miscelleanous/wiki/alayer.png)
