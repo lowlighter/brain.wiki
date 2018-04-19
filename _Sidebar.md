@@ -9,8 +9,8 @@
 * [Kawashima]
 * [Parrot]
 * [Pong]
-* [Prédiction]
+* [Prédiction](https://github.com/lowlighter/brain/wiki/Pr%C3%A9diction)
 * [Recording]
 * [Shifumi]
-* [Training]
+* [Training](https://github.com/lowlighter/brain/wiki/Training)
 * [Training (custom)]
